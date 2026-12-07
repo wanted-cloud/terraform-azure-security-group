@@ -17,13 +17,13 @@ This repository represents a template for a Terraform building block module as w
 
 The following requirements are needed by this module:
 
-- <a name="requirement_azuread"></a> [azuread](#requirement\_azuread) (~> 3.4.0)
+- <a name="requirement_azuread"></a> [azuread](#requirement\_azuread) (3.9.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azuread"></a> [azuread](#provider\_azuread) (~> 3.4.0)
+- <a name="provider_azuread"></a> [azuread](#provider\_azuread) (3.9.0)
 
 ## Required Inputs
 
@@ -207,8 +207,8 @@ Description: The members of the Azure AD group.
 
 The following resources are used by this module:
 
-- [azuread_group.this](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/resources/group) (resource)
-- [azuread_group_member.this](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/resources/group_member) (resource)
+- [azuread_group.this](https://registry.terraform.io/providers/hashicorp/azuread/3.9.0/docs/resources/group) (resource)
+- [azuread_group_member.this](https://registry.terraform.io/providers/hashicorp/azuread/3.9.0/docs/resources/group_member) (resource)
 
 ## Usage
 
